@@ -1,4 +1,5 @@
-**CLOUD-VENDOR-API**
+# VendorHub
+## Enterprise Vendor Management System
 A small web service that keeps details about cloud vendors (for example: AWS, Azure, GCP, or any service provider).
 It stores their ID, name, address, phone number in a database (MySQL) and allows anyone to interact with it using REST APIs.
 
